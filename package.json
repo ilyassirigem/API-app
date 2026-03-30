@@ -16,6 +16,8 @@
     "lint": "eslint . --fix"
   },
   "dependencies": {
+    "@openai/codex": "^0.117.0",
+    "codex": "^0.2.3",
     "dotenv": "^17.2.3",
     "express": "^5.2.1",
     "zod": "^4.2.1"
